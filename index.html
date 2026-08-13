@@ -277,6 +277,14 @@
     white-space: nowrap;
   }
   .proof-item p { margin: 0; color: var(--ink-soft); font-size: 0.94rem; max-width: 60ch; }
+  .proof-item video {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    margin-top: 1.1rem;
+    border: 1px solid var(--line);
+    background: #000;
+  }
   .proof-more {
     font-size: 0.88rem;
     color: var(--ink-soft);
@@ -433,6 +441,9 @@
     <div class="proof-item">
       <div class="row"><span class="name">PropIQ</span><span class="status">2025 &ndash; present</span></div>
       <p>Full home-maintenance management platform, built solo using AI-native development: 1,500+ commits, 100+ API integrations.</p>
+      <video controls preload="metadata" poster="propiq-demo-poster.jpg" playsinline>
+        <source src="propiq-demo.mp4" type="video/mp4">
+      </video>
     </div>
     <div class="proof-more mono">+ additional product work currently in stealth</div>
   </section>
